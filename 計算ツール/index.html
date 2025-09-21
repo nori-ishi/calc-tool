@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ぶどう販売計算</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    .grape-row { margin-bottom: 10px; }
+    .hidden { display: none; }
+    table { border-collapse: collapse; margin-top: 20px; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+  </style>
+</head>
+<body>
+  <!-- 計算ページ -->
+  <div id="calc-page">
+    <h1>ぶどう販売 計算ページ</h1>
+    <div id="grape-list"></div>
+    <button id="add-btn">追加</button>
+    <button id="confirm-btn">金額確定</button>
+  </div>
+
+  <!-- 結果ページ -->
+  <div id="result-page" class="hidden">
+    <h3>明細</h3>
+    <table id="details-table">
+      <thead>
+        <tr>
+          <th>種類</th>
+          <th>数量(kg)</th>
+          <th>単価(円)</th>
+          <th>小計(円)</th>
+          <th>取消</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <h2 style="text-align: right;">合計金額</h2>
+    <p id="total-amount">0 円</p>
+    <button id="download-btn">CSVダウンロード</button>
+    <button id="back-btn">戻る</button>
+    <button id="checkout-btn">決済完了</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
